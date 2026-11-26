@@ -80,7 +80,7 @@ A young man wearing glasses and an all-black short-sleeve t-shirt and athletic s
 
 A close-up portrait of a 36-year-old Asian woman with long, dark, straight hair parted in the middle, wearing a black top, silver hoop earrings, and a delicate silver chain necklace with a small pendant. She has a soft, contemplative expression, looking slightly off-camera. Indoor setting with a clean, neutral off-white wall in the background, creating a minimalist and focused environment. Medium close-up shot, eye-level framing, subject centered, capturing the head and shoulders with a shallow depth of field. Soft, diffused frontal lighting, likely from a professional beauty light, creating gentle catchlights in the eyes and smooth, even illumination across the face with minimal shadow falloff. High-resolution capture showing natural skin texture, fine pores, subtle makeup with winged eyeliner and a soft lip tint, individual hair strands, and the metallic sheen of the silver jewelry. Clean, professional, and serene atmosphere with a neutral color palette of soft skin tones, deep black, and cool silver accents.
 
-## 舞蹈生桥上blems
+## 舞蹈生桥上摆拍
 
 <!-- 场景: bridge | 语料命中 1 条 -->
 
